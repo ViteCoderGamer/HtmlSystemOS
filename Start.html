@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+ <body>
+    <head>
+        <html>
+            <img src="Screenshot 2026-12-06 12.41.26 PM.png">
+            <!DOCTYPE html>
+<html>
+<body>
+    <h1>Starting, Updating Firmware And CPU...</h1>
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Timed Button Example</title>
+  <style>
+    /* Style the link to look like a button */
+    .next-btn {
+      display: none; /* Hidden by default */
+      padding: 12px 24px;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-family: sans-serif;
+      font-weight: bold;
+    }
+    .next-btn:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <p id="timer-text">Please wait <span id="seconds">5</span> seconds...</p>
+  
+  <!-- Replace "next-page.html" with your target URL -->
+  <a href="Erorr.html" id="myButton" class="next-btn">Go</a>
+
+  <script>
+    let timeLeft = 5; // Set your delay in seconds
+    const timerElement = document.getElementById("seconds");
+    const timerText = document.getElementById("timer-text");
+    const button = document.getElementById("myButton");
+
+    // Update the countdown every 1 second (1000ms)
+    const countdown = setInterval(() => {
+      timeLeft--;
+      timerElement.textContent = timeLeft;
+
+      // When the timer reaches 0, stop the timer and show the button
+      if (timeLeft <= 0) {
+        clearInterval(countdown);
+        timerText.style.display = "none"; // Hide the countdown text
+        button.style.display = "inline-block"; // Show the button
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
+
+  <style>
+    .my-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+  }
+
+  </style>
+
+</body>
+</html>
+
+        </html>
+    </head>
+ </body>
